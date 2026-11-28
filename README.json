@@ -117,7 +117,7 @@
             "id": 273036595,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-25T17:02:46Z",
+            "last_commit": "2026-11-28T02:51:17Z",
             "open_issues": 15,
             "owner": "devoxa",
             "repo": "prisma-relay-cursor-connection",
@@ -147,7 +147,7 @@
             "id": 510493496,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T18:47:41Z",
+            "last_commit": "2026-11-28T00:22:33Z",
             "open_issues": 41,
             "owner": "morintd",
             "repo": "prismock",
@@ -636,7 +636,7 @@
                 "open_issues": 250,
                 "owner": "RobertCraigie",
                 "repo": "prisma-client-py",
-                "stars": 2089,
+                "stars": 2088,
                 "topics": [
                   "asyncio",
                   "database",
@@ -837,10 +837,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-13T19:35:07Z",
-            "open_issues": 1679,
+            "open_issues": 1683,
             "owner": "calcom",
             "repo": "cal.diy",
-            "stars": 50437,
+            "stars": 50454,
             "topics": [
               "next-auth",
               "nextjs",
@@ -873,7 +873,7 @@
             "open_issues": 874,
             "owner": "wasp-lang",
             "repo": "wasp",
-            "stars": 18814,
+            "stars": 18813,
             "topics": [
               "javascript",
               "node",
@@ -1010,7 +1010,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:05:37.837Z",
+    "last_updated": "2026-11-28T22:30:14.879Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome things regarding Prisma ecosystem.",
