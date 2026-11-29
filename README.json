@@ -837,10 +837,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-13T19:35:07Z",
-            "open_issues": 1683,
+            "open_issues": 1685,
             "owner": "calcom",
             "repo": "cal.diy",
-            "stars": 50454,
+            "stars": 50491,
             "topics": [
               "next-auth",
               "nextjs",
@@ -870,10 +870,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-27T17:20:09Z",
-            "open_issues": 874,
+            "open_issues": 873,
             "owner": "wasp-lang",
             "repo": "wasp",
-            "stars": 18813,
+            "stars": 18816,
             "topics": [
               "javascript",
               "node",
@@ -1010,7 +1010,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:30:14.879Z",
+    "last_updated": "2026-11-29T22:43:11.249Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome things regarding Prisma ecosystem.",
