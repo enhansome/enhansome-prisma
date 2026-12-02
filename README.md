@@ -75,7 +75,7 @@ This is a collection of **awesome resources** about [Prisma](https://www.prisma.
 
 ### :gear: Schema Visualization Tools
 
-* [Prisma ERD Generator](https://github.com/keonik/prisma-erd-generator) ⭐ 1,033 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-01
+* [Prisma ERD Generator](https://github.com/keonik/prisma-erd-generator) ⭐ 1,032 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-01
 * [Prisma Editor - A powerful tool to visualize and edit Prisma Schema](https://github.com/mohammed-bahumaish/prisma-editor) ⭐ 1,031 | 🐛 33 | 🌐 TypeScript | 📅 2026-09-09
 * [DBML Generator](https://github.com/notiz-dev/prisma-dbml-generator) ⭐ 741 | 🐛 21 | 🌐 TypeScript | 📅 2024-02-15
 * [`prisma-markdown` - Markdown generator, including ERD and descriptions](https://github.com/samchon/prisma-markdown) ⭐ 528 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-16
@@ -119,7 +119,7 @@ This is a collection of **awesome resources** about [Prisma](https://www.prisma.
 
 ## :family\_man\_woman\_girl\_boy: Community
 
-* [GitHub](https://github.com/prisma/prisma/) ⭐ 47,813 | 🐛 2,745 | 🌐 TypeScript | 📅 2026-12-01
+* [GitHub](https://github.com/prisma/prisma/) ⭐ 47,817 | 🐛 2,750 | 🌐 TypeScript | 📅 2026-12-02
 * [Website](https://prisma.io)
 * [Docs](https://prisma.io/docs/)
 * [Blog](https://prisma.io/blog)
@@ -128,10 +128,10 @@ This is a collection of **awesome resources** about [Prisma](https://www.prisma.
 
 ## :space\_invader: Projects Using Prisma
 
-* [Calendso](https://github.com/calendso/calendso) ⭐ 50,513 | 🐛 1,688 | 🌐 TypeScript | 📅 2026-11-13
-* [Wasp](https://github.com/wasp-lang/wasp) ⭐ 18,816 | 🐛 866 | 🌐 TypeScript | 📅 2026-11-30 Wasp is a declarative domain-specific language for developing, building, and deploying modern Javascript full-stack web apps with less code.
-* [Tottem](https://github.com/poulainv/tottem) ⭐ 972 | 🐛 45 | 🌐 TypeScript | 📅 2023-01-24
-* [tRPC Prisma Starter](https://github.com/trpc/examples-next-prisma-starter) ⭐ 786 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - Starter project with Prisma + Next.js + CI + testing + E2E type-safety using [tRPC](https://trpc.io)
+* [Calendso](https://github.com/calendso/calendso) ⭐ 50,545 | 🐛 1,690 | 🌐 TypeScript | 📅 2026-11-13
+* [Wasp](https://github.com/wasp-lang/wasp) ⭐ 18,819 | 🐛 886 | 🌐 TypeScript | 📅 2026-12-02 Wasp is a declarative domain-specific language for developing, building, and deploying modern Javascript full-stack web apps with less code.
+* [Tottem](https://github.com/poulainv/tottem) ⭐ 971 | 🐛 45 | 🌐 TypeScript | 📅 2023-01-24
+* [tRPC Prisma Starter](https://github.com/trpc/examples-next-prisma-starter) ⭐ 786 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01 - Starter project with Prisma + Next.js + CI + testing + E2E type-safety using [tRPC](https://trpc.io)
 * [prisma-next-auth-graphql-starter](https://github.com/wangel13/prisma-next-auth-graphql-starter) ⭐ 76 | 🐛 3 | 🌐 TypeScript | 📅 2023-11-21 - Fullstack starter with Prisma, next-auth, next.js, tailwindcss and graphql-shield
 * [NestJS Crud Prisma](https://github.com/silicon-hills/nestjs-crud-prisma) ⚠️ Archived - Crud for restful api's built with NestJS and Prisma (uses [NestJSX CRUD](https://github.com/nestjsx/crud) ⭐ 4,316 | 🐛 289 | 🌐 TypeScript | 📅 2026-10-13)
 * [Neighborhood Pet Manager](https://github.com/AustinGil/npm) ⭐ 7 | 🐛 0 | 🌐 JavaScript | 📅 2023-05-11
@@ -157,4 +157,4 @@ related or neighboring rights to this work.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
